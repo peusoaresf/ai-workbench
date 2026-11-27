@@ -1,8 +1,8 @@
 package com.example.fakes
 
-import com.example.domain.llm.models.ChatCompletionRequest
-import com.example.domain.llm.models.ChatCompletionResponse
-import com.example.domain.llm.ports.LlmClient
+import com.example.domain.llm.model.ChatCompletionRequest
+import com.example.domain.llm.model.ChatCompletionResponse
+import com.example.domain.llm.port.LlmClient
 
 // TODO: still unsure where to place the fakes but... placing in its domain feels wrong since it's an
 // implementation of a port, not exactly a service directly provided by any domain... if anything it should go

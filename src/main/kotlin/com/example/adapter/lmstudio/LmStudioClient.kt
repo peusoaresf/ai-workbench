@@ -1,9 +1,9 @@
 package com.example.adapter.lmstudio
 
-import com.example.domain.llm.models.ChatCompletionRequest
-import com.example.domain.llm.models.ChatCompletionResponse
-import com.example.domain.llm.models.ChatMessage
-import com.example.domain.llm.ports.LlmClient
+import com.example.domain.llm.model.ChatCompletionRequest
+import com.example.domain.llm.model.ChatCompletionResponse
+import com.example.domain.llm.model.ChatMessage
+import com.example.domain.llm.port.LlmClient
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.request.post

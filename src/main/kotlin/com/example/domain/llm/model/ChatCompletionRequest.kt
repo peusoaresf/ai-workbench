@@ -1,4 +1,4 @@
-package com.example.domain.llm.models
+package com.example.domain.llm.model
 
 data class ChatCompletionRequest(
     val model: String,

@@ -1,4 +1,4 @@
-package com.example.domain.llm.models
+package com.example.domain.llm.model
 
 import kotlinx.serialization.Serializable
 

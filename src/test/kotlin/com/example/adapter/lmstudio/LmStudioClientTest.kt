@@ -1,8 +1,8 @@
 package com.example.adapter.lmstudio
 
-import com.example.domain.llm.models.ChatCompletionRequest
-import com.example.domain.llm.models.ChatCompletionResponse
-import com.example.domain.llm.models.ChatMessage
+import com.example.domain.llm.model.ChatCompletionRequest
+import com.example.domain.llm.model.ChatCompletionResponse
+import com.example.domain.llm.model.ChatMessage
 import io.kotest.core.spec.style.BehaviorSpec
 import io.kotest.matchers.shouldBe
 import io.ktor.client.HttpClient
