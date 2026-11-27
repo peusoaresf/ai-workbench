@@ -7,7 +7,7 @@ import io.ktor.client.statement.bodyAsText
 import io.ktor.http.HttpStatusCode
 import io.ktor.server.testing.testApplication
 
-class HealthRouteTest : BehaviorSpec({
+class HttpApiTest : BehaviorSpec({
   Given("a running application") {
       When("the health endpoint is requested") {
           Then("it returns an OK response") {
